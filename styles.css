@@ -1,0 +1,63 @@
+*{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin: 10px;
+    padding:2px;
+    box-sizing: border-box;
+
+}
+body{
+    background-color: antiquewhite;
+}
+header{
+    background-color: orange;
+    position: relative;
+    border-radius: 10px;
+}
+h2{
+    padding: 10px;
+}
+
+.contenedor{
+    background-color: rgba(255, 196, 0, 0.51);
+    border-radius: 10px;
+}
+
+input{
+    background-color: antiquewhite;
+    
+}
+button{
+    background-color: antiquewhite;
+    border-radius: 4px;
+    transition: transform 0.2s ease-in-out;
+}
+
+button:hover{
+    transform: scale(1.07);
+    background-color: rgb(185, 172, 155);
+}
+
+/* Estilos de la lista */
+.error {
+    border: solid 1px red;
+    background: lightcoral;
+}
+
+.ok {
+    border: solid 1px green;
+    background: lightgreen;
+}
+
+.input-error{
+    border: solid 2px red;
+}
+
+.input-ok{
+    border: solid 2px green;
+}
+
+/* Estilos del marcador */
+
+.lider {
+    color: green;
+}

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Gestor de partido</title>
+</head>
+
+<body>
+    <header>
+        <h1>Partido Amistoso</h1>
+    </header>
+    <!-- Lista de jugadores -->
+    <main class="contenedor">
+
+        <div class="fila">
+            <label for="jugador">Nombre del jugador</label>
+            <input type="text" id="jugador" placeholder="Por ejemplo:Alex">
+            <button id="btnAñadir">Añadir</button>
+        </div>
+
+        <div id="mensajes" aria-live="polite"></div>
+
+        <h2>Convocados:</h2>
+        <ul id="listaJugadores"></ul>
+    </main>
+
+    <!-- Equipos -->
+    <div class="contenedor">
+
+        <h2>Equipos</h2>
+        <form action="" id="formulario">
+            <input type="text" id="input1" placeholder="Nombre del equipo local">
+            <input type="text" id="input2" placeholder="Nombre del equipo visitante">
+            <button type="submit" id="guardar nombres">Guardar Nombres</button>
+        </form>
+
+        <div class="equipo" id="equipo1">
+            <h2 class="nombre">Local</h2>
+            <p class="puntos" id="puntos1">0</p>
+
+            <button data-equipo="1" data-suma="1">+1</button>
+            <button data-equipo="1" data-suma="2">+2</button>
+            <button data-equipo="1" data-suma="3">+3</button>
+        </div>
+
+        <div class="equipo" id="equipo2">
+            <h2 class="nombre">Visitante</h2>
+            <p class="puntos" id="puntos2">0</p>
+
+            <button data-equipo="2" data-suma="1">+1</button>
+            <button data-equipo="2" data-suma="2">+2</button>
+            <button data-equipo="2" data-suma="3">+3</button>
+        </div>
+        <h2>Timpo de posession</h2>
+
+        <p id="contador">24</p>
+
+        <button id="reiniciar">Reiniciar</button>
+    </div>
+
+    <script src="marcador+lista+cuenta_atras.js"></script>
+</body>
+
+</html>
